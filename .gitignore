@@ -1,0 +1,4 @@
+__pycache__/
+*.duckdb
+data/
+reports/run_log.txt

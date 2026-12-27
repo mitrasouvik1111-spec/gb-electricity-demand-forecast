@@ -1,0 +1,73 @@
+{
+ "train_rows": 81030,
+ "test_rows": 33532,
+ "best_iterations": {
+  "underlying": 3999,
+  "solar": 127,
+  "wind": 159
+ },
+ "test_start": "2025-01-01",
+ "test_end": "2026-11-30",
+ "mape": {
+  "naive": 0.08441,
+  "neso_fc": 0.02895,
+  "lgb": 0.04233,
+  "lgb_perfect_weather": 0.0363,
+  "lgb_known_solar_wind": 0.02914,
+  "blend": 0.02983
+ },
+ "mae_mw": {
+  "naive": 2146,
+  "neso_fc": 721,
+  "lgb": 1033,
+  "blend": 733
+ },
+ "months_lgb_beats_neso": 0,
+ "months_total": 23,
+ "peak_mape": {
+  "neso_fc": 0.02191,
+  "lgb": 0.0275,
+  "blend": 0.01928
+ },
+ "mape_by_daytype": {
+  "Holidays & Christmas": {
+   "ape_neso_fc": 0.0321,
+   "ape_lgb": 0.0492,
+   "ape_blend": 0.0315
+  },
+  "Weekdays": {
+   "ape_neso_fc": 0.0277,
+   "ape_lgb": 0.0412,
+   "ape_blend": 0.0291
+  },
+  "Weekends": {
+   "ape_neso_fc": 0.0316,
+   "ape_lgb": 0.0442,
+   "ape_blend": 0.0313
+  }
+ },
+ "weather_forecast_cost_pp": 0.603,
+ "temp_forecast_mae_c": 0.78,
+ "solar_wind_cost_pp": 0.716,
+ "solar_mae_mw": 415,
+ "wind_mae_mw": 647,
+ "solar_capacity_mw": {
+  "2020": 13471,
+  "2021": 14008,
+  "2022": 15037,
+  "2023": 16793,
+  "2024": 18720,
+  "2025": 22126,
+  "2026": 25014
+ },
+ "midday_june_july_nd_mw": {
+  "2020": 24774,
+  "2021": 26561,
+  "2022": 24062,
+  "2023": 22665,
+  "2024": 22626,
+  "2025": 21437,
+  "2026": 19827
+ },
+ "mw_per_degree_below_12c": 975
+}
